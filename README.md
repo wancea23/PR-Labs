@@ -9,6 +9,7 @@ Laboratory works for the Network Programming course (PR) at the Technical Univer
 | Lab1 | Concurrency in practice | Done | [Lab1/Lab1_IonMorosanu_FAF-242.pdf](Lab1/Lab1_IonMorosanu_FAF-242.pdf) |
 | Lab2 | A coffee shop server (TCP sockets) | Done | [Lab2/Lab2_IonMorosanu_FAF-242.pdf](Lab2/Lab2_IonMorosanu_FAF-242.pdf) |
 | Lab3 | A local network chat (UDP, multicast, encryption) | Done | [Lab3/Lab3_IonMorosanu_FAF-242.pdf](Lab3/Lab3_IonMorosanu_FAF-242.pdf) |
+| Lab4 | A message broker (HTTP REST streaming and gRPC) | Done | [Lab4/Lab4_IonMorosanu_FAF-242.pdf](Lab4/Lab4_IonMorosanu_FAF-242.pdf) |
 
 ## Lab1: Concurrency in practice
 
@@ -48,3 +49,10 @@ the protocol and the design are in [Lab2/README.md](Lab2/README.md).
 A serverless chat on UDP sockets in C#: multicast general channel, unicast private messages encrypted with
 AES-GCM, plus a second peer in Python. Build and run instructions, the message format and the design are in
 [Lab3/README.md](Lab3/README.md).
+
+## Lab4: A message broker
+
+A publish/subscribe message broker in C# with persistent disk storage, background ordered delivery and
+Bearer token authorization, built in two parts: HTTP (`HttpListener` and `HttpClient`) in Part 1 and
+gRPC (`Grpc.AspNetCore` and `Grpc.Net.Client`) in Part 2. Build and run instructions, the API and the
+contract are in [Lab4/README.md](Lab4/README.md).
